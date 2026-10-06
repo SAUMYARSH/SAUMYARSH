@@ -1,22 +1,9 @@
 # Saumya Singh
 
-**Pharmacologist (M.Pharm)** working on neuropharmacology and the gut–brain axis, now
-learning to contribute to scientific open source.
+**Pharmacologist (M.Pharm).** Neuropharmacology, the gut–brain axis, and the wet-lab end
+of drug research. Now moving into scientific open source.
 
 📍 Surat, Gujarat, India · ✉️ saumyarsh23@gmail.com
-
----
-
-## Background
-
-- **M.Pharm, Pharmacology**, Maliba Pharmacy College, Surat (2024–2026) · CGPA 8.4
-- **B.Pharm**, C.K. Pithawalla Institute of Pharmaceutical Science & Research, Surat (2019–2023) · CGPA 7.9
-
-**Competitive exams**
-
-- **AIR 135**, NIPER 2024, Medicinal Chemistry
-- **AIR 1701**, GPAT 2024
-- **94.07 percentile**, GPAT 2023
 
 ---
 
@@ -30,9 +17,18 @@ dysfunction and gut dysbiosis.
 
 - Neuroprotection assessed across **behavioural, biochemical and molecular** parameters
 - Gut–brain axis dysfunction characterised by **16S rRNA microbiota profiling** and
-  **TMAO quantification via LC-MS/MS**
+  **TMAO quantification by LC-MS/MS**
 - Proposed a **dual-target strategy** addressing metabolic dysfunction and dysbiosis
   together, rather than either in isolation
+
+---
+
+## Background
+
+- **M.Pharm, Pharmacology**, Maliba Pharmacy College, Surat (2024–2026) · CGPA 8.4
+- **B.Pharm**, C.K. Pithawalla Institute of Pharmaceutical Science & Research, Surat (2019–2023) · CGPA 7.9
+
+**AIR 135** NIPER 2024, Medicinal Chemistry · **AIR 1701** GPAT 2024 · **94.07 percentile** GPAT 2023
 
 ---
 
@@ -40,9 +36,9 @@ dysfunction and gut dysbiosis.
 
 | | |
 |---|---|
-| **Domain** | Pharmacovigilance · Drug formulation & quality control · Clinical research · Regulatory affairs · Laboratory techniques · Data documentation |
+| **Laboratory** | 16S rRNA amplicon profiling · LC-MS/MS quantification · *In vivo* behavioural, biochemical and molecular assays |
+| **Domain** | Pharmacovigilance · Formulation & quality control · Clinical research · Regulatory affairs · Data documentation |
 | **Technical** | Python (basic) · SQL (basic) · Microsoft Office |
-| **Analysis** | 16S rRNA amplicon profiling · LC-MS/MS quantification · *In vivo* behavioural assays |
 
 **Certifications:** Data Management for Clinical Research (Coursera) · Drug Regulatory
 Affairs (Udemy) · Google Analytics · Statistical Data Treatment in Formulation Development
@@ -50,18 +46,16 @@ Affairs (Udemy) · Google Analytics · Statistical Data Treatment in Formulation
 
 ---
 
-## What I'm working toward
+## Open source
 
-I'm new to open source and starting deliberately: contributing where pharmacology domain
+I'm starting out, and starting deliberately: contributing where pharmacology domain
 knowledge is the useful part, while I build up my Python.
 
-Areas I'm aiming at:
-
 - 🦠 **Microbiome analysis.** I've run 16S rRNA profiling end to end and want to help make
-  those tools and their documentation clearer for wet-lab researchers.
+  those tools, and their documentation, clearer for wet-lab researchers.
 - ⚗️ **Mass spectrometry workflows,** particularly LC-MS/MS quantification.
 - 💊 **Pharmacology and clinical data curation:** drug–target data, adverse event
   reporting, clinical research data management.
 
-If you maintain a project in these areas and need someone who can sanity-check the
-*science*, not just the code, I'd genuinely like to help. Please get in touch.
+If you maintain a project in these areas and want someone who can check the *science*
+rather than the code, open an issue here or email me. I'd like to help.
