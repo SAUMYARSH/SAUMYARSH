@@ -1,7 +1,7 @@
 # Saumya Singh
 
-**Pharmacologist (M.Pharm).** Neuropharmacology, the gut–brain axis, and the wet-lab end
-of drug research. Now moving into scientific open source.
+**Pharmacologist (M.Pharm).** Neuropharmacology and the gut–brain axis in the lab; now
+contributing to open source tools for pharmacokinetics and clinical data.
 
 📍 Surat, Gujarat, India · ✉️ saumyarsh23@gmail.com
 
@@ -38,7 +38,7 @@ dysfunction and gut dysbiosis.
 |---|---|
 | **Laboratory** | 16S rRNA amplicon profiling · LC-MS/MS quantification · *In vivo* behavioural, biochemical and molecular assays |
 | **Domain** | Pharmacovigilance · Formulation & quality control · Clinical research · Regulatory affairs · Data documentation |
-| **Technical** | Python (basic) · SQL (basic) · Microsoft Office |
+| **Technical** | R and Julia (fixes, tests and docs in pharmacokinetic packages) · Git and GitHub · Python (basic) · SQL (basic) · Microsoft Office |
 
 **Certifications:** Data Management for Clinical Research (Coursera) · Drug Regulatory
 Affairs (Udemy) · Google Analytics · Statistical Data Treatment in Formulation Development
@@ -48,14 +48,31 @@ Affairs (Udemy) · Google Analytics · Statistical Data Treatment in Formulation
 
 ## Open source
 
-I'm starting out, and starting deliberately: contributing where pharmacology domain
-knowledge is the useful part, while I build up my Python.
+I work on scientific tools where pharmacology is the useful part: checking that
+pharmacokinetic results match the hand calculation, and that clinical data examples make
+clinical sense.
 
-- 🦠 **Microbiome analysis.** I've run 16S rRNA profiling end to end and want to help make
-  those tools, and their documentation, clearer for wet-lab researchers.
-- ⚗️ **Mass spectrometry workflows,** particularly LC-MS/MS quantification.
-- 💊 **Pharmacology and clinical data curation:** drug–target data, adverse event
-  reporting, clinical research data management.
+- **[PKNCA](https://github.com/humanpred/pknca)** (noncompartmental analysis in R), listed as
+  a contributor: [#753](https://github.com/humanpred/pknca/pull/753) threshold crossings in
+  AUC above a concentration, [#754](https://github.com/humanpred/pknca/pull/754) non-positive
+  manual half-life fits
+- **[MetidaNCA.jl](https://github.com/PharmCat/MetidaNCA.jl)** (noncompartmental analysis in
+  Julia): [#58](https://github.com/PharmCat/MetidaNCA.jl/pull/58) precompilation fix,
+  [#59](https://github.com/PharmCat/MetidaNCA.jl/pull/59) clearance and volume docs
+- **[tidyvpc](https://github.com/certara/tidyvpc)** (visual predictive checks):
+  [#76](https://github.com/certara/tidyvpc/pull/76) variability correction for
+  prediction-corrected values
+- **[Catalyst.jl](https://github.com/SciML/Catalyst.jl)**:
+  [#1613](https://github.com/SciML/Catalyst.jl/pull/1613), a tutorial on oral, repeated and
+  infusion drug dosing
+- **[BlindingIndex.jl](https://github.com/JuliaHealth/BlindingIndex.jl)** (blinding in
+  clinical trials): fixes and documentation for James' and Bang's indices
+- Also merged in [Capr](https://github.com/OHDSI/Capr/pull/147),
+  [HealthLLM.jl](https://github.com/JuliaHealth/HealthLLM.jl/pull/69),
+  [MethodOfLines.jl](https://github.com/SciML/MethodOfLines.jl/pull/738) and
+  [Julia](https://github.com/JuliaLang/julia/pull/63616)
 
-If you maintain a project in these areas and want someone who can check the *science*
-rather than the code, open an issue here or email me. I'd like to help.
+Full list on my [CV](https://saumyarsh.github.io/cv/).
+
+**Open to roles** in pharmacovigilance, medical writing, clinical data management and
+pharmacometrics, in Bengaluru or remote. Email me.
