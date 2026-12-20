@@ -56,12 +56,24 @@ clinical sense.
   a contributor: [#753](https://github.com/humanpred/pknca/pull/753) threshold crossings in
   AUC above a concentration, [#754](https://github.com/humanpred/pknca/pull/754) non-positive
   manual half-life fits
-- **[MetidaNCA.jl](https://github.com/PharmCat/MetidaNCA.jl)** (noncompartmental analysis in
-  Julia): [#58](https://github.com/PharmCat/MetidaNCA.jl/pull/58) precompilation fix,
-  [#59](https://github.com/PharmCat/MetidaNCA.jl/pull/59) clearance and volume docs
+- **[MetidaNCA.jl](https://github.com/PharmCat/MetidaNCA.jl)** and
+  **[MetidaBioeq.jl](https://github.com/PharmCat/MetidaBioeq.jl)** (NCA and bioequivalence in
+  Julia): [#61](https://github.com/PharmCat/MetidaNCA.jl/pull/61) AUMCinf, MRTinf and partial
+  AUCs when the dose is not at time 0, [#18](https://github.com/PharmCat/MetidaBioeq.jl/pull/18)
+  FDA scaled limits for narrow therapeutic index drugs, plus
+  [#58](https://github.com/PharmCat/MetidaNCA.jl/pull/58) and
+  [#59](https://github.com/PharmCat/MetidaNCA.jl/pull/59)
 - **[tidyvpc](https://github.com/certara/tidyvpc)** (visual predictive checks):
   [#76](https://github.com/certara/tidyvpc/pull/76) variability correction for
-  prediction-corrected values
+  prediction-corrected values, [#80](https://github.com/certara/tidyvpc/pull/80) binless
+  censoring keeps the input data order
+- **[PKPDsim](https://github.com/InsightRX/PKPDsim)** (PK/PD simulation):
+  [#165](https://github.com/InsightRX/PKPDsim/pull/165) dosing compartments of removed doses
+- **[Synthea](https://github.com/synthetichealth/synthea)** (synthetic patient data):
+  [#1804](https://github.com/synthetichealth/synthea/pull/1804),
+  [#1806](https://github.com/synthetichealth/synthea/pull/1806) and
+  [#1808](https://github.com/synthetichealth/synthea/pull/1808), medication doses and
+  age-appropriate antibiotics
 - **[Catalyst.jl](https://github.com/SciML/Catalyst.jl)**:
   [#1613](https://github.com/SciML/Catalyst.jl/pull/1613), a tutorial on oral, repeated and
   infusion drug dosing
